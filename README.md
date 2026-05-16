@@ -136,7 +136,7 @@ Added Checkout screen with user data and location getting
 
 ![tables](./images/s_17.jpg)
 
-Added successfully order screen
+Added successfully order screen with no getting back
 
 ![tables](./images/s_18.jpg)
 
