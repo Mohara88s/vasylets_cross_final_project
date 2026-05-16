@@ -123,20 +123,25 @@ screenshots demonstrating Context API & Redux HW 6
 ![tables](./images/s_14.jpg)
 
 Added animation to BucketCard and used React.memo.
+
 ![tables](./images/s_15.jpg)
 
 For final:
 
 Added animation to Hero
+
 ![tables](./images/s_16.jpg)
 
 Added Checkout screen with user data and location getting
+
 ![tables](./images/s_17.jpg)
 
 Added successfully order screen
+
 ![tables](./images/s_18.jpg)
 
 Added user data changing at the Profile screen
+
 ![tables](./images/s_19.jpg)
 ![tables](./images/s_20.jpg)
 ![tables](./images/s_21.jpg)
